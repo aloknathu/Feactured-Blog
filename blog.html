@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Featured Blog Section</title>
+
+<style>
+    body {
+        font-family: "Segoe UI", Arial, sans-serif;
+        margin: 0;
+        padding: 30px;
+        background: linear-gradient(to right, #eef2f3, #ffffff);
+    }
+
+    h2 {
+        text-align: center;
+        margin-bottom: 25px;
+        color: #2c3e50;
+    }
+
+
+    .blog-section {
+        display: flex;
+        gap: 25px;
+        padding: 25px;
+        background-color: #ffffff;
+        border-radius: 12px;
+        box-shadow: 0 10px 30px rgba(0,0,0,0.08);
+    }
+
+    
+    .blog-card {
+        background: #fafafa;
+        padding: 20px;
+        width: 33%;
+        border-radius: 12px;
+        text-align: center;
+        transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+
+    .blog-card:hover {
+        transform: translateY(-8px);
+        box-shadow: 0 12px 25px rgba(0,0,0,0.15);
+    }
+
+    .blog-card h3 {
+        color: #34495e;
+        margin-bottom: 12px;
+    }
+
+    .blog-card p {
+        color: #555;
+        font-size: 15px;
+        line-height: 1.6;
+    }
+
+
+    img[src$="Lw="] {
+        width: 50%;
+        border-top-right-radius: 25px;
+        border-bottom-left-radius: 25px;
+        margin-bottom: 15px;
+    }
+
+    img[src$="&s"] {
+        width: 50%;
+        border-top-right-radius: 25px;
+        border-bottom-left-radius: 25px;
+        margin-bottom: 15px;
+    }
+
+
+    a[href^="https"] {
+        color: #e74c3c;
+        font-weight: bold;
+    }
+
+    
+    a {
+        display: inline-block;
+        margin-top: 10px;
+        text-decoration: none;
+        color: #2980b9;
+        font-size: 14px;
+        transition: color 0.3s ease;
+    }
+
+    a:hover {
+        text-decoration: underline;
+        color: #16a085;
+    }
+
+
+
+
+    @media (max-width: 600px) {
+        .blog-section {
+            flex-direction: column;
+        }
+
+        .blog-card {
+            width: 100%;
+        }
+
+        h3 {
+            font-size: 18px;
+        }
+
+        p {
+            font-size: 14px;
+        }
+    }
+
+    @media (orientation: portrait) {
+        .blog-section {
+            background-color: lightyellow;
+        }
+    }
+</style>
+</head>
+
+<body>
+
+<h2>🌟 Featured Blogs</h2>
+
+<div class="blog-section">
+
+    <div class="blog-card">
+        <h3>Nature & Peace</h3>
+        <img src="https://media.istockphoto.com/id/1550071750/photo/green-tea-tree-leaves-camellia-sinensis-in-organic-farm-sunlight-fresh-young-tender-bud.jpg?s=612x612&w=0&k=20&c=RC_xD5DY5qPH_hpqeOY1g1pM6bJgGJSssWYjVIvvoLw=" alt="Nature">
+        <p>Experience calmness and balance through the beauty of nature.</p>
+        <a href="https://example.com/nature">Read More →</a>
+    </div>
+
+    <div class="blog-card">
+        <h3>Technology Today</h3>
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRwptQwrhca5LstZpInCcJr3HpXDwPSMUjAEA&s" alt="Technology">
+        <p>Discover how modern technology is shaping our digital future.</p>
+        <a href="http://example.com/tech">Read More →</a>
+    </div>
+
+    <div class="blog-card">
+        <h3>Web Design Basics</h3>
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTKup-vnbASM_l3P9R_SQOKljxGNtQRS620eg&s" alt="Design">
+        <p>Learn simple and effective web design principles.</p>
+        <a href="https://example.com/design">Read More →</a>
+    </div>
+
+</div>
+
+</body>
+</html>
